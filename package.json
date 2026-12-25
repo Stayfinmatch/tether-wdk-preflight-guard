@@ -1,0 +1,60 @@
+{
+  "name": "tether-wdk-preflight-guard",
+  "version": "1.0.0",
+  "description": "Local-first pre-execution security middleware for Tether WDK (@tetherto/wdk): direct RPC USDt/USDT0 blacklist & Token-2022 freeze checks across EVM, TRON, and Solana, raw calldata & ERC-4337 batch drainer decoding, counterfeit Flash-USDT blocking, address-poisoning detection, and rolling spend caps.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/guard.test.mjs",
+    "check": "node --check src/index.mjs && node --check test/guard.test.mjs && node --check examples/wdk-middleware-demo.mjs"
+  },
+  "peerDependencies": {
+    "@tetherto/wdk": ">=1.0.0-beta.1"
+  },
+  "peerDependenciesMeta": {
+    "@tetherto/wdk": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "tether",
+    "wdk",
+    "usdt",
+    "usdt0",
+    "wallet-development-kit",
+    "self-custody",
+    "erc4337",
+    "eip7702",
+    "tron",
+    "solana",
+    "ai-agents",
+    "qvac",
+    "preflight"
+  ],
+  "author": "Stefan Kachevskii <stefankach@gmail.com> (https://github.com/Stayfinmatch)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Stayfinmatch/tether-wdk-preflight-guard.git"
+  },
+  "homepage": "https://github.com/Stayfinmatch/tether-wdk-preflight-guard#readme",
+  "bugs": {
+    "url": "https://github.com/Stayfinmatch/tether-wdk-preflight-guard/issues"
+  }
+}
